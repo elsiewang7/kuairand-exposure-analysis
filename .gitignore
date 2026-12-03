@@ -1,0 +1,15 @@
+# Downloaded dataset and generated analysis data
+/data/raw/
+/data/processed/
+/KuaiRand-*.tar.gz
+
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS metadata
+.DS_Store
