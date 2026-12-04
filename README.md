@@ -1,6 +1,6 @@
 # KuaiRand Analysis: Exposure and Engagement in Short-Video Recommendations
 
-This project uses KuaiRand-Pure to compare how impressions are distributed across videos and creators under standard recommendations and randomized exposure on Kuaishou. The next phase will examine whether videos that viewers engage with under randomized exposure also receive more standard impressions.
+This project uses KuaiRand-Pure to compare how impressions are distributed across videos and creators under standard recommendations and randomized exposure on Kuaishou. The project also examines whether videos with higher watch fractions under randomized exposure receive more impressions under standard recommendations.
 
 ## Exposure findings
 
@@ -10,6 +10,10 @@ Standard recommendations concentrated impressions among fewer videos and creator
 | --- | ---: | ---: | ---: | ---: |
 | 5,829 videos | 60.87% | 11.70% | 0.744 | 0.067 |
 | 5,206 creators | 59.95% | 20.96% | 0.739 | 0.180 |
+
+## Engagement findings
+
+Among 5,681 videos shown in both logs within app scenario 1, average watch fraction under randomized exposure had a modest positive association with standard impressions (Spearman’s ρ = 0.244). Median standard impressions rose from 5 in the lowest watch-fraction quartile to 17 in the highest.
 
 ## Data
 
@@ -36,3 +40,4 @@ Run the notebooks in this order:
 
 1. [Data preparation](notebooks/data_preparation.ipynb) checks coverage and overlap across the logs and generates `data/processed/video_exposure.csv`.
 2. [Exposure analysis](notebooks/exposure_analysis.ipynb) compares top impression shares and Gini coefficients and plots the video exposure distributions.
+3. [Engagement analysis](notebooks/engagement_analysis.ipynb) compares randomized watch fraction with standard impressions for the same videos.
